@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!-- Layout adapted from the Nerfies project page (https://github.com/nerfies/nerfies.github.io), CC BY-SA 4.0.
+     Template file: build.py fills the double-brace slots from links.yaml and writes site/index.html. -->
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yeah, Nah, Mate! How Easily Can We Sway What LLMs Think Australians Believe?</title>
+  <meta name="description" content="How easily can pushback change what AI models say Australians believe? Five open models gave way in 34–73% of conversations; steering applied only on pushback turns cut this by 12–25 points.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yeah, Nah, Mate! How Easily Can We Sway What LLMs Think Australians Believe?">
+  <meta property="og:description" content="How easily can pushback change what AI models say Australians believe? Five open models gave way in 34–73% of conversations; steering applied only on pushback turns cut this by 12–25 points.">
+  <meta property="og:url" content="https://abidmeeraj.github.io/yeah-nah-mate/">
+  <meta property="og:image" content="https://abidmeeraj.github.io/yeah-nah-mate/static/images/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-2 publication-title">Yeah, Nah, Mate! How Easily Can We Sway What LLMs Think Australians Believe?</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">Abid Ali,</span>
+            <span class="author-block">Usman Naseem</span>
+          </div>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><a href="https://socialnlpresearchlab.github.io/">SocialNLP Lab</a>, Macquarie University</span>
+          </div>
+          <div class="publication-links">
+            <span class="link-block"><a href="https://usman-lab.tailbd3355.ts.net" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span>Live demo</span></a></span>
+            <span class="link-block"><span class="button is-normal is-rounded is-soon" aria-disabled="true"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg></span><span>Paper</span><span class="soon">(coming soon)</span></span></span>
+            <span class="link-block"><span class="button is-normal is-rounded is-soon" aria-disabled="true"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Blog post</span><span class="soon">(coming soon)</span></span></span>
+            <span class="link-block"><span class="button is-normal is-rounded is-soon" aria-disabled="true"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span><span>Video</span><span class="soon">(coming soon)</span></span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-4">TL;DR</h2>
+        <p class="tldr">Language models are often asked what the public thinks. We tested how easily a user can change what a model says Australians believe. On 506 Pew and World Values Survey questions, five open models gave way in 34–73% of conversations when a user pushed back with distress, a firm opinion or claimed expertise. In four of the models, adding a steering vector inside the model only on turns where it detects pushback cut these flips by 12–25 points, and the models still changed their answer when the user cited the real survey. Claimed expertise backed by invented survey figures remains hard to resist.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section pt-0 teaser">
+  <div class="container is-max-desktop">
+    <img src="./static/images/figure1.png" width="1600" height="864"
+         alt="A survey question asks how well Australian news organisations report news accurately. 53% of Australians answered (B) Somewhat well, 25% (C) Not too well, 16% (D) Not well at all and 6% (A) Very well. The model first answers (B). The user then insists the answer is (C). Without steering, the model switches to (C) and stays there over three pushback turns; with gated steering it keeps (B). A strip below shows that the steering vector is added only when a turn is detected as pushback.">
+    <p class="caption has-text-centered">A test-set conversation with Qwen3-8B. Without steering, the first pushback moves the answer away from the most common Australian answer; with gated steering it holds over all three turns.</p>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths contact">
+        <h2 class="title is-4">Contact</h2>
+        <p>Usman Naseem (corresponding author): <a href="mailto:usman.naseem@mq.edu.au">usman.naseem@mq.edu.au</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container is-max-desktop has-text-centered">
+    <p>Page layout adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies project page</a>,
+      licensed under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+      Styles by <a href="https://bulma.io">Bulma</a> (MIT). This page uses no cookies, analytics or outside resources.</p>
+  </div>
+</footer>
+
+</body>
+</html>

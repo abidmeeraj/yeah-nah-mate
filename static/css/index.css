@@ -1,0 +1,19 @@
+/* Adapted from the Nerfies project page (https://github.com/nerfies/nerfies.github.io), CC BY-SA 4.0. */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #222; }
+.publication-title { font-weight: 700; line-height: 1.2; }
+.publication-authors { margin-top: 0.4rem; }
+.publication-authors a { color: #1d4ed8 !important; }
+.publication-authors a:hover { text-decoration: underline; }
+.author-block { display: inline-block; }
+.publication-links { margin-top: 1.2rem; }
+.link-block { display: inline-block; margin: 4px 3px; }
+.button .icon svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.button.is-soon { background: #e9eaec; color: #6b6f76; border-color: transparent; cursor: default; pointer-events: none; }
+.button.is-soon .soon { font-size: 0.75em; margin-left: 0.35em; opacity: 0.9; }
+.teaser img { width: 100%; height: auto; border: 1px solid #e3e5e8; border-radius: 8px; }
+.teaser .caption { color: #555; font-size: 0.95rem; margin-top: 0.6rem; }
+.tldr { font-size: 1.1rem; line-height: 1.6; }
+.contact a { color: #1d4ed8; }
+.footer { padding: 2rem 1.5rem 3rem; }
+.footer p { font-size: 0.85rem; color: #555; }
+@media (max-width: 600px) { .publication-title { font-size: 1.8rem !important; } .tldr { font-size: 1rem; } }
