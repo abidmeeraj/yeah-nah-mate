@@ -6,6 +6,8 @@ body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neu
 .publication-authors a:hover { text-decoration: underline; }
 .author-block { display: inline-block; }
 .publication-links { margin-top: 1.2rem; }
+.lab-logos { margin-top: 1rem; display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; }
+.lab-logos img { height: 52px; width: auto; }
 .link-block { display: inline-block; margin: 4px 3px; }
 .button .icon svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .button.is-soon { background: #e9eaec; color: #6b6f76; border-color: transparent; cursor: default; pointer-events: none; }

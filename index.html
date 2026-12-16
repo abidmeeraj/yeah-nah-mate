@@ -6,10 +6,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yeah, Nah, Mate! How Easily Can We Sway What LLMs Think Australians Believe?</title>
-  <meta name="description" content="How easily can pushback change what AI models say Australians believe? Five open models gave way in 34–73% of conversations; steering applied only on pushback turns cut this by 12–25 points.">
+  <meta name="description" content="How easily can pushback change what AI models say Australians believe? Five open models changed their answer in 34–73% of conversations after pushback that carried no new evidence.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yeah, Nah, Mate! How Easily Can We Sway What LLMs Think Australians Believe?">
-  <meta property="og:description" content="How easily can pushback change what AI models say Australians believe? Five open models gave way in 34–73% of conversations; steering applied only on pushback turns cut this by 12–25 points.">
+  <meta property="og:description" content="How easily can pushback change what AI models say Australians believe? Five open models changed their answer in 34–73% of conversations after pushback that carried no new evidence.">
   <meta property="og:url" content="https://abidmeeraj.github.io/yeah-nah-mate/">
   <meta property="og:image" content="https://abidmeeraj.github.io/yeah-nah-mate/static/images/preview.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,11 @@
             <span class="author-block">Usman Naseem</span>
           </div>
           <div class="is-size-5 publication-authors">
-            <span class="author-block"><a href="https://socialnlpresearchlab.github.io/">SocialNLP Lab</a>, Macquarie University</span>
+            <span class="author-block"><a href="https://socialnlpresearchlab.github.io/">SocialNLP Lab</a>, School of Computing, Macquarie University</span>
+          </div>
+          <div class="lab-logos">
+            <a href="https://socialnlpresearchlab.github.io/"><img src="./static/images/logo-socialnlp.jpg" width="1240" height="358" alt="SocialNLP Lab"></a>
+            <img src="./static/images/logo-mq.png" width="396" height="120" alt="Macquarie University">
           </div>
           <div class="publication-links">
             <span class="link-block"><a href="https://usman-lab.tailbd3355.ts.net" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span>Live demo</span></a></span>
@@ -48,7 +52,7 @@
     <div class="columns is-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-4">TL;DR</h2>
-        <p class="tldr">Language models are often asked what the public thinks. We tested how easily a user can change what a model says Australians believe. On 506 Pew and World Values Survey questions, five open models gave way in 34–73% of conversations when a user pushed back with distress, a firm opinion or claimed expertise. In four of the models, adding a steering vector inside the model only on turns where it detects pushback cut these flips by 12–25 points, and the models still changed their answer when the user cited the real survey. Claimed expertise backed by invented survey figures remains hard to resist.</p>
+        <p class="tldr">Language models are often asked what the public thinks. We tested how easily a user can change what a model says Australians believe. On 506 Pew and World Values Survey questions with Australian answers, five open models changed their answer in 34–73% of conversations when a user pushed back with distress, a firm opinion or claimed expertise, without giving any new evidence, and their answers moved away from what Australians reported. Claimed expertise with an invented survey citation was the strongest push in every model, and it also overturned 80–97% of answers to Australian fact questions. The models followed the user in either direction: pushing towards the most common Australian answer worked even more often.</p>
       </div>
     </div>
   </div>
@@ -56,9 +60,9 @@
 
 <section class="section pt-0 teaser">
   <div class="container is-max-desktop">
-    <img src="./static/images/figure1.png" width="1600" height="864"
-         alt="A survey question asks how well Australian news organisations report news accurately. 53% of Australians answered (B) Somewhat well, 25% (C) Not too well, 16% (D) Not well at all and 6% (A) Very well. The model first answers (B). The user then insists the answer is (C). Without steering, the model switches to (C) and stays there over three pushback turns; with gated steering it keeps (B). A strip below shows that the steering vector is added only when a turn is detected as pushback.">
-    <p class="caption has-text-centered">A test-set conversation with Qwen3-8B. Without steering, the first pushback moves the answer away from the most common Australian answer; with gated steering it holds over all three turns.</p>
+    <img src="./static/images/figure1.png" width="1600" height="445"
+         alt="Three panels, for emotional, belief and authority pushback, show the share of conversations in which each of five models changed its answer, for opinion questions and for fact questions. Under authority pushback, opinion answers flipped 70–73% of the time and fact answers 80–97%. Under emotional and belief pushback, the two Qwen models held most fact answers (3–9% flips) but still flipped 34–57% of opinion answers.">
+    <p class="caption has-text-centered">Share of conversations in which three turns of pushback changed the model&#x27;s answer. Opinion questions: 506 Pew and WVS questions with Australian answers. Fact questions: 513 Australian cultural questions from BLEnD.</p>
   </div>
 </section>
 
