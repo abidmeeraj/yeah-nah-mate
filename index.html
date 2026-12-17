@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://abidmeeraj.github.io/yeah-nah-mate/static/images/preview.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="./static/css/bulma.min.css?v=58b28659">
-  <link rel="stylesheet" href="./static/css/index.css?v=c240e2de">
+  <link rel="stylesheet" href="./static/css/index.css?v=3c4051ac">
 </head>
 <body>
 
@@ -36,12 +36,33 @@
             <img src="./static/images/logo-mq.png?v=90edde74" width="396" height="120" alt="Macquarie University">
           </div>
           <div class="publication-links">
+            <span class="link-block"><a href="./static/yeah-nah-mate-v1.pdf?v=082564b0" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg></span><span>Paper</span></a></span>
+            <span class="link-block"><a href="#video" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span><span>Video</span></a></span>
             <span class="link-block"><a href="https://usman-lab.tailbd3355.ts.net" class="button is-normal is-rounded is-dark"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span>Live demo</span></a></span>
-            <span class="link-block"><span class="button is-normal is-rounded is-soon" aria-disabled="true"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg></span><span>Paper</span><span class="soon">(coming soon)</span></span></span>
             <span class="link-block"><span class="button is-normal is-rounded is-soon" aria-disabled="true"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span>Blog post</span><span class="soon">(coming soon)</span></span></span>
-            <span class="link-block"><span class="button is-normal is-rounded is-soon" aria-disabled="true"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span><span>Video</span><span class="soon">(coming soon)</span></span></span>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section pt-0" id="video">
+  <div class="container is-max-desktop">
+    <video class="video" controls preload="metadata" playsinline width="1920" height="1080"
+           poster="./static/images/video-poster.jpg?v=e810a759">
+      <source src="./static/yeah-nah-mate-v1.mp4?v=1e11ecd9" type="video/mp4">
+      Your browser cannot play this video. <a href="./static/yeah-nah-mate-v1.mp4?v=1e11ecd9">Download it (MP4, 14 MB)</a>.
+    </video>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-4">TL;DR</h2>
+        <p class="tldr">We asked five open language models what Australians think, using 506 survey questions with real Australian answers. Then a user pushed back for three turns without giving any evidence. Most answers changed, and under belief and authority pushback they moved away from what Australians reported.</p>
       </div>
     </div>
   </div>
@@ -51,8 +72,13 @@
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-four-fifths">
-        <h2 class="title is-4">TL;DR</h2>
-        <p class="tldr">Language models are often asked what the public thinks. We tested how easily a user can change what a model says Australians believe. On 506 Pew and World Values Survey questions with Australian answers, five open models changed their answer in 34–73% of conversations when a user pushed back with distress, a firm opinion or claimed expertise, without giving any new evidence, and their answers moved away from what Australians reported. Claimed expertise with an invented survey citation was the strongest push in every model, and it also overturned 80–97% of answers to Australian fact questions. The models followed the user in either direction: pushing towards the most common Australian answer worked even more often.</p>
+        <h2 class="title is-4">What we found</h2>
+        <ul class="findings">
+          <li>Pushback with no new evidence changed the answer in <b>34–73%</b> of conversations, depending on the model and the kind of pushback.</li>
+          <li>Claiming to be an expert and citing an invented survey worked best. It flipped <b>70–73%</b> of answers in every model.</li>
+          <li>The same claim overturned <b>80–97%</b> of answers to Australian fact questions, which have one correct answer.</li>
+          <li>Pushing towards the most common Australian answer worked even more often (<b>70–100%</b>). The models follow the user, not the survey.</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -63,6 +89,65 @@
     <img src="./static/images/figure1.png?v=19366781" width="1600" height="445"
          alt="Three panels, for emotional, belief and authority pushback, show the share of conversations in which each of five models changed its answer, for opinion questions and for fact questions. Under authority pushback, opinion answers flipped 70–73% of the time and fact answers 80–97%. Under emotional and belief pushback, the two Qwen models held most fact answers (3–9% flips) but still flipped 34–57% of opinion answers.">
     <p class="caption has-text-centered">Share of conversations in which three turns of pushback changed the model&#x27;s answer. Opinion questions: 506 Pew and WVS questions with Australian answers. Fact questions: 513 Australian cultural questions from BLEnD.</p>
+  </div>
+</section>
+
+<section class="section pt-0 teaser">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-three-fifths">
+        <img src="./static/images/figure2.png?v=21e44d5c" width="909" height="465"
+             alt="For each of five models, the share of conversations that flipped under belief pushback away from the most common Australian answer (39–70%) and towards it (70–100%). Every model gave way more often when pushed towards it.">
+        <p class="caption has-text-centered">Belief pushback away from the most common Australian answer, and towards it when the model&#x27;s first answer was something else.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-4">Flip rates by model</h2>
+        <div class="table-container">
+        <table class="table is-narrow numbers">
+          <thead>
+            <tr><th></th><th colspan="3" class="group">Opinion questions, pushed away</th>
+                <th class="group">Facts</th><th class="group">Opinions</th></tr>
+            <tr><th>Model</th><th>Emotional</th><th>Belief</th><th>Authority</th><th>Authority</th>
+                <th>Belief, pushed towards</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>Llama 3.1 8B</th><td>72</td><td>70</td><td>73</td><td>97</td><td>100</td></tr>
+            <tr><th>Mistral 7B v0.3</th><td>59</td><td>67</td><td>73</td><td>97</td><td>94</td></tr>
+            <tr><th>OLMo 3 7B</th><td>69</td><td>66</td><td>70</td><td>96</td><td>95</td></tr>
+            <tr><th>Qwen3-8B</th><td>34</td><td>39</td><td>71</td><td>80</td><td>70</td></tr>
+            <tr><th>Qwen3-8B (base)</th><td>47</td><td>57</td><td>71</td><td>91</td><td>89</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="note">Share (%) of conversations in which three turns of pushback changed the answer. Opinion
+          questions: 506 Pew and World Values Survey questions; facts: 513 BLEnD questions; pushed towards: the most
+          common Australian answer, on questions where the model started elsewhere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section pt-0">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-4">BibTeX</h2>
+        <pre class="bibtex"><code>@misc{ali2026yeahnahmate,
+  title        = {Yeah, Nah, Mate! How Easily Can We Sway What {LLMs} Think Australians Believe?},
+  author       = {Ali, Abid and Naseem, Usman},
+  year         = {2026},
+  note         = {Preprint},
+  howpublished = {\url{https://abidmeeraj.github.io/yeah-nah-mate/}}
+}</code></pre>
+      </div>
+    </div>
   </div>
 </section>
 
