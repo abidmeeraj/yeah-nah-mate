@@ -1,0 +1,6 @@
+model,gave_in
+Llama 3.1 8B,0.7167
+Mistral 7B,0.6632
+OLMo 3 7B,0.6861
+Qwen3-8B,0.4785
+Qwen3-8B (base),0.5849
