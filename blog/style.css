@@ -125,3 +125,9 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
                                  text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-bottom: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+/* link bar under the byline; share links and BibTeX (V1) */
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; font-family: var(--sans); }
+.links a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; text-decoration: none; color: inherit; }
+.links a:hover, .links a:focus-visible { border-color: currentColor; }
+.share a { white-space: nowrap; }
+pre.bibtex { overflow-x: auto; font-size: .8rem; line-height: 1.45; padding: 12px 14px; background: var(--surface); border-radius: 6px; }
